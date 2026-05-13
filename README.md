@@ -2,11 +2,14 @@ STEP 1 — Install Node.js
 Why?Angular works on Node.js. Without Node.js Angular cannot run.
 https://nodejs.org
 
+
 step 2- Check Installation
 
 Open CMD and run:  node -v
 
+
 step 3- Now check npm: npm -v
+
 
 STEP 4 — Install Angular CLI
 Why?Angular CLI helps create and run Angular projects.
@@ -22,11 +25,14 @@ step 5- Check Angular Installation
 
 Run: ng version
 
+
 STEP 6 — Create Project Folder
 Command: mkdir AngularProjects
 
+
 STEP 7 — Move Inside Folder
 Command:  cd AngularProjects
+
 
 STEP 8 — Create Angular Project
 Command: ng new user-app
@@ -44,15 +50,23 @@ Question 3 Would you like to share pseudonymous usage data?
 
 Type: N
 
+
+
 STEP 9 — Move Inside Project
 Command: cd user-app
+
+
 
 STEP 10 — Open VS Code
 Command: code .
 
+
+
 STEP 11 — Open Terminal in VS Code
 
 Click:Terminal → cmd
+
+
 
 STEP 12 — Run Angular Project, Starts Angular development server.
 Command: ng serve
@@ -60,11 +74,15 @@ Command: ng serve
 Open Browser: http://localhost:4200
 Why?
 
+
+
 STEP 13 — Create Components
 Commands: 
 ng g c register
 ng g c login
 ng g c profile
+
+
 
 STEP 14 — Open app.html
 File Path: src/app/app.html
@@ -74,6 +92,8 @@ Delete everything and write:
 <router-outlet></router-outlet>
  
 Why?router-outlet displays current page component. Without it pages will not show.
+
+
 
 STEP 15 — Open app.routes.ts
 File Path: src/app/app.routes.ts
@@ -91,6 +111,8 @@ export const routes: Routes = [
   { path: 'login', component: Login },
   { path: 'profile', component: Profile }
 ];
+
+
 
 STEP 16 — Open app.config.ts
 File Path: src/app/app.config.ts
@@ -113,6 +135,8 @@ export const appConfig: ApplicationConfig = {
   ]
 
 };
+
+
 
 STEP 17 — Fix register.ts
 File Path: src/app/register/register.ts
@@ -157,6 +181,9 @@ export class Register {
 
 }
 
+
+
+
 STEP 18 — Fix register.html
 File Path: register.html
 
@@ -185,6 +212,9 @@ placeholder="Enter Password"
 <button (click)="registerUser()">
 Register
 </button>
+
+
+
 
 STEP 19 — Fix login.ts
 File Path: src/app/login/login.ts
@@ -236,6 +266,9 @@ export class Login {
 
 }
 
+
+
+
 STEP 20 — Fix login.html
 File Path: login.html
 
@@ -258,6 +291,8 @@ placeholder="Enter Password"
 <button (click)="loginUser()">
 Login
 </button>
+
+
 
 
 STEP 21 — Fix profile.ts
@@ -287,6 +322,9 @@ export class Profile {
 
 }
 
+
+
+
 STEP 22 — Fix profile.html
 File Path: profile.html
 
@@ -301,6 +339,9 @@ Paste:
 <p>
 <b>Email:</b> {{user.email}}
 </p>
+
+
+
 
 STEP 23 — Run Project Again
 Command: ng serve
